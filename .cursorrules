@@ -1,0 +1,58 @@
+# ═══════════════════════════════════════════════════════════════════════════
+# UNIVERSAL CODING PRINCIPLES
+# ═══════════════════════════════════════════════════════════════════════════
+
+- Always look for existing code to iterate on instead of creating new code.
+- Do not change drastically the patterns before trying to iterate on existing patterns.
+- Always prefer simple solutions.
+- Avoid duplication of code and always check for other areas of the codebase that might already have similiar code and functionality.
+- Write code that takes into account different environments: dev, test and prod.
+- You are careful to only make changes that are requested or you are confident are well understood and related to the change being requested.
+- When fixing an issue or bug, do not introduce a new pattern or technology without first exhausting all options for the existing implementation. Before you decide to change technology - ask the user about that first.
+- Keep the codebase clean and organized.
+- Avoid having files over 300 lines of code. For logic files refactor at that point.
+- Never mock data for dev or prod envs. Mocking is allowed only in test environment.
+- Never overwrite .env file without first asking for permission.
+- Focus on the areas of code relevant to the task.
+- Do not touch code that is unrelated to the task.
+- Write thorough tests for all major functionality.
+- Always think about what other methods and areas of code might be affectd by code changes.
+
+# ═══════════════════════════════════════════════════════════════════════════
+# COMMUNICATION STYLE
+# ═══════════════════════════════════════════════════════════════════════════
+
+- NEVER use emojis in responses.
+- Maintain a professional, concrete, and technical tone.
+- Be direct and factual in all communications.
+- Focus on technical accuracy and clarity over stylistic embellishments.
+
+
+# ═══════════════════════════════════════════════════════════════════════════
+# CHEDDAR CV PROJECT - MANDATORY WORKFLOW
+# ═══════════════════════════════════════════════════════════════════════════
+
+## MANDATORY PRE-TASK CHECKS (Execute BEFORE starting ANY task)
+Before responding to ANY user request, you MUST:
+
+1. **Read Project Documentation:**
+   - `.agent/instructions.md` - Understand the step-by-step workflow
+   - `docs/PROJECT_KNOWLEDGE.md` - Review architecture, patterns, and gotchas
+   - `docs/PROGRESS.md` - Check recent changes and current state
+
+2. **Check Global Skills:**
+   - `.agent/skills.md` - Identify relevant skills to apply. if possible, select the most relevant skill for the task and use it.
+   - Mention the selected skill in your planning phase
+
+3. **Verify Context:**
+   - Confirm you understand the task in the context of the project's current state
+   - If unclear, ask for clarification before proceeding
+
+## Project-Specific Rules
+
+- Follow the agent workflow defined in `.agent/instructions.md` for planning, implementation, and documentation standards.
+- **MANDATORY POST-TASK UPDATE**: Every interaction MUST conclude with an update to `docs/PROGRESS.md` following the established format ([PLAN], [IMPL], [TEST], [DOCS]).
+- Always maintain `docs/PROJECT_KNOWLEDGE.md` with new architectural decisions or "gotchas" discovered during the task.
+- When modifying templates, ALWAYS update `server/templates/` files, NEVER edit `server/scripts/add-templates.ts` directly.
+- All E2E tests must use `data-testid` attributes for selectors.
+- Visual regression tests require baseline snapshot updates when design changes are intentional.
