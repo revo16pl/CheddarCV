@@ -80,13 +80,3 @@ server/     # backend Fastify + DB + serwisy
 tests/e2e/  # testy Playwright
 docs/       # dokumentacja projektu
 ```
-
-## Bezpieczeństwo
-
-Przed wypchnięciem zmian do Git:
-
-- upewnij się, że nie commitujesz `.env*`, lokalnych ustawień IDE i raportów testów,
-- nie commituj `cheddar.db` z realnym kluczem API,
-- rotuj klucz OpenAI, jeśli był kiedykolwiek zapisany w niepewnym miejscu.
-
-Repo ma skonfigurowane `.gitignore` pod najczęstsze lokalne i wrażliwe pliki.
